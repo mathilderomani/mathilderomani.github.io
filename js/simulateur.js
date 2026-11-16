@@ -69,7 +69,7 @@
       etape2: { type: "mult", mult: { prudent: 1.2, realiste: 1.35, ambitieux: 1.5 }, plafond: 0.4 }
     }
   };
-  // L'offre au moment de l'achat (systeme.io, via la leçon de Théo)
+  // L'offre au moment de l'achat (fourchette publiée par systeme.io)
   var PANIER = { prudent: 1.2, realiste: 1.3, ambitieux: 1.4 };
   var AIDE_SCENARIO = {
     prudent: "Le bas des fourchettes publiées. Le cas où tout ne se passe pas comme prévu.",
